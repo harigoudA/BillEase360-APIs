@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Hari\\APIs\\BillEase360\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{40AF35D6-76BE-4C4D-B878-0BF038D79306}|BillEase360.Infrastructure\\BillEase360.Infrastructure.csproj|d:\\hari\\apis\\billease360\\billease360.infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40AF35D6-76BE-4C4D-B878-0BF038D79306}|BillEase360.Infrastructure\\BillEase360.Infrastructure.csproj|solutionrelative:billease360.infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40AF35D6-76BE-4C4D-B878-0BF038D79306}|BillEase360.Infrastructure\\BillEase360.Infrastructure.csproj|d:\\hari\\apis\\billease360\\billease360.infrastructure\\persistence\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40AF35D6-76BE-4C4D-B878-0BF038D79306}|BillEase360.Infrastructure\\BillEase360.Infrastructure.csproj|solutionrelative:billease360.infrastructure\\persistence\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B91BED5-83AB-48B1-A41A-70EC44057223}|BillEase360.Application\\BillEase360.Application.csproj|d:\\hari\\apis\\billease360\\billease360.application\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B91BED5-83AB-48B1-A41A-70EC44057223}|BillEase360.Application\\BillEase360.Application.csproj|solutionrelative:billease360.application\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33B87DA3-C0AF-43D3-974A-7A35B5FE2D24}|BillEase360.Api\\BillEase360.Api.csproj|d:\\hari\\apis\\billease360\\billease360.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33B87DA3-C0AF-43D3-974A-7A35B5FE2D24}|BillEase360.Api\\BillEase360.Api.csproj|solutionrelative:billease360.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33B87DA3-C0AF-43D3-974A-7A35B5FE2D24}|BillEase360.Api\\BillEase360.Api.csproj|d:\\hari\\apis\\billease360\\billease360.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{33B87DA3-C0AF-43D3-974A-7A35B5FE2D24}|BillEase360.Api\\BillEase360.Api.csproj|solutionrelative:billease360.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33B87DA3-C0AF-43D3-974A-7A35B5FE2D24}|BillEase360.Api\\BillEase360.Api.csproj|d:\\hari\\apis\\billease360\\billease360.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33B87DA3-C0AF-43D3-974A-7A35B5FE2D24}|BillEase360.Api\\BillEase360.Api.csproj|solutionrelative:billease360.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEE7620A-C317-406E-9348-EB6F4B4D5E72}|BillEase360.Domain\\BillEase360.Domain.csproj|d:\\hari\\apis\\billease360\\billease360.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEE7620A-C317-406E-9348-EB6F4B4D5E72}|BillEase360.Domain\\BillEase360.Domain.csproj|solutionrelative:billease360.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B91BED5-83AB-48B1-A41A-70EC44057223}|BillEase360.Application\\BillEase360.Application.csproj|d:\\hari\\apis\\billease360\\billease360.application\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B91BED5-83AB-48B1-A41A-70EC44057223}|BillEase360.Application\\BillEase360.Application.csproj|solutionrelative:billease360.application\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40AF35D6-76BE-4C4D-B878-0BF038D79306}|BillEase360.Infrastructure\\BillEase360.Infrastructure.csproj|d:\\hari\\apis\\billease360\\billease360.infrastructure\\repositories\\invoicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40AF35D6-76BE-4C4D-B878-0BF038D79306}|BillEase360.Infrastructure\\BillEase360.Infrastructure.csproj|solutionrelative:billease360.infrastructure\\repositories\\invoicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40AF35D6-76BE-4C4D-B878-0BF038D79306}|BillEase360.Infrastructure\\BillEase360.Infrastructure.csproj|d:\\hari\\apis\\billease360\\billease360.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40AF35D6-76BE-4C4D-B878-0BF038D79306}|BillEase360.Infrastructure\\BillEase360.Infrastructure.csproj|solutionrelative:billease360.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Hari\\APIs\\BillEase360\\BillEase360.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "BillEase360.Api\\appsettings.json",
+              "ToolTip": "D:\\Hari\\APIs\\BillEase360\\BillEase360.Api\\appsettings.json",
+              "RelativeToolTip": "BillEase360.Api\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-23T18:00:12.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\Hari\\APIs\\BillEase360\\BillEase360.Api\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "BillEase360.Api\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\Hari\\APIs\\BillEase360\\BillEase360.Api\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "BillEase360.Api\\Controllers\\ProductsController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T16:23:31.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "D:\\Hari\\APIs\\BillEase360\\BillEase360.Infrastructure\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "BillEase360.Infrastructure\\Repositories\\ProductRepository.cs",
+              "ToolTip": "D:\\Hari\\APIs\\BillEase360\\BillEase360.Infrastructure\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "BillEase360.Infrastructure\\Repositories\\ProductRepository.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAB4AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T16:19:11.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "D:\\Hari\\APIs\\BillEase360\\BillEase360.Application\\DTOs\\ProductDto.cs",
+              "RelativeDocumentMoniker": "BillEase360.Application\\DTOs\\ProductDto.cs",
+              "ToolTip": "D:\\Hari\\APIs\\BillEase360\\BillEase360.Application\\DTOs\\ProductDto.cs",
+              "RelativeToolTip": "BillEase360.Application\\DTOs\\ProductDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T15:43:01.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Hari\\APIs\\BillEase360\\BillEase360.Domain\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "BillEase360.Domain\\Entities\\Product.cs",
+              "ToolTip": "D:\\Hari\\APIs\\BillEase360\\BillEase360.Domain\\Entities\\Product.cs",
+              "RelativeToolTip": "BillEase360.Domain\\Entities\\Product.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T15:36:49.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DbContext.cs",
+              "DocumentMoniker": "D:\\Hari\\APIs\\BillEase360\\BillEase360.Infrastructure\\Persistence\\DbContext.cs",
+              "RelativeDocumentMoniker": "BillEase360.Infrastructure\\Persistence\\DbContext.cs",
+              "ToolTip": "D:\\Hari\\APIs\\BillEase360\\BillEase360.Infrastructure\\Persistence\\DbContext.cs",
+              "RelativeToolTip": "BillEase360.Infrastructure\\Persistence\\DbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T05:50:05.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Hari\\APIs\\BillEase360\\BillEase360.Api\\Program.cs",
+              "RelativeDocumentMoniker": "BillEase360.Api\\Program.cs",
+              "ToolTip": "D:\\Hari\\APIs\\BillEase360\\BillEase360.Api\\Program.cs",
+              "RelativeToolTip": "BillEase360.Api\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T16:24:19.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "D:\\Hari\\APIs\\BillEase360\\BillEase360.Application\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "BillEase360.Application\\Interfaces\\IProductService.cs",
+              "ToolTip": "D:\\Hari\\APIs\\BillEase360\\BillEase360.Application\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "BillEase360.Application\\Interfaces\\IProductService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T15:45:44.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InvoiceRepository.cs",
+              "DocumentMoniker": "D:\\Hari\\APIs\\BillEase360\\BillEase360.Infrastructure\\Repositories\\InvoiceRepository.cs",
+              "RelativeDocumentMoniker": "BillEase360.Infrastructure\\Repositories\\InvoiceRepository.cs",
+              "ToolTip": "D:\\Hari\\APIs\\BillEase360\\BillEase360.Infrastructure\\Repositories\\InvoiceRepository.cs",
+              "RelativeToolTip": "BillEase360.Infrastructure\\Repositories\\InvoiceRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T05:52:04.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "D:\\Hari\\APIs\\BillEase360\\BillEase360.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "BillEase360.Infrastructure\\Repositories\\UserRepository.cs",
+              "ToolTip": "D:\\Hari\\APIs\\BillEase360\\BillEase360.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "BillEase360.Infrastructure\\Repositories\\UserRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T05:51:49.296Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "BillEase360.Application/1.0.0": {
+        "dependencies": {
+          "BillEase360.Domain": "1.0.0"
+        },
+        "runtime": {
+          "BillEase360.Application.dll": {}
+        }
+      },
+      "BillEase360.Domain/1.0.0": {
+        "runtime": {
+          "BillEase360.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BillEase360.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BillEase360.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

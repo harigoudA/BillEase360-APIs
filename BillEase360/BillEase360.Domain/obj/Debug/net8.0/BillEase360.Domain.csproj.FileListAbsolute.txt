@@ -1,0 +1,11 @@
+D:\Hari\APIs\BillEase360\BillEase360.Domain\bin\Debug\net8.0\BillEase360.Domain.deps.json
+D:\Hari\APIs\BillEase360\BillEase360.Domain\bin\Debug\net8.0\BillEase360.Domain.dll
+D:\Hari\APIs\BillEase360\BillEase360.Domain\bin\Debug\net8.0\BillEase360.Domain.pdb
+D:\Hari\APIs\BillEase360\BillEase360.Domain\obj\Debug\net8.0\BillEase360.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Hari\APIs\BillEase360\BillEase360.Domain\obj\Debug\net8.0\BillEase360.Domain.AssemblyInfoInputs.cache
+D:\Hari\APIs\BillEase360\BillEase360.Domain\obj\Debug\net8.0\BillEase360.Domain.AssemblyInfo.cs
+D:\Hari\APIs\BillEase360\BillEase360.Domain\obj\Debug\net8.0\BillEase360.Domain.csproj.CoreCompileInputs.cache
+D:\Hari\APIs\BillEase360\BillEase360.Domain\obj\Debug\net8.0\BillEase360.Domain.dll
+D:\Hari\APIs\BillEase360\BillEase360.Domain\obj\Debug\net8.0\refint\BillEase360.Domain.dll
+D:\Hari\APIs\BillEase360\BillEase360.Domain\obj\Debug\net8.0\BillEase360.Domain.pdb
+D:\Hari\APIs\BillEase360\BillEase360.Domain\obj\Debug\net8.0\ref\BillEase360.Domain.dll
